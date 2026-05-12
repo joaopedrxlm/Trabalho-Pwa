@@ -1,0 +1,183 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta 
+        name="viewport" 
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>Gwent Deck Manager</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="manifest" href="manifest.json">
+    <link rel="icon" href="assets/icons/favicon.png" type="image/png">
+
+</head>
+
+<body>
+
+    <header class="main-header">
+
+        <h1>Gwent Deck Manager</h1>
+
+        <p>
+            Gerencie suas cartas e monte seus decks
+        </p>
+
+    </header>
+
+    <main class="main-content">
+
+
+        <section class="form-section">
+
+            <form id="card-form">
+
+
+
+                <div class="input-group">
+
+                    <label for="card-image">
+                        Imagem da carta
+                    </label>
+
+                    <input
+                        type="file"
+                        id="card-image"
+                        accept="image/*"
+                    >
+
+                    <img
+                        id="image-preview"
+                        src=""
+                        alt="Preview da carta"
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="card-name">
+                        Nome da carta
+                    </label>
+
+                    <input
+                        type="text"
+                        id="card-name"
+                        placeholder="Ex: Geralt de Rivia"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label for="faction">
+                        Facção
+                    </label>
+
+                    <select id="faction" required>
+
+                        <option value="">
+                            Escolha uma facção
+                        </option>
+
+                        <option value="Neutra">
+                            Neutra
+                        </option>
+
+                        <option value="Reinos do Norte">
+                            Reinos do Norte
+                        </option>
+
+                        <option value="Nilfgaard">
+                            Nilfgaard
+                        </option>
+
+                        <option value="Monstros">
+                            Monstros
+                        </option>
+
+                        <option value="Scoia'tael">
+                            Scoia'tael
+                        </option>
+
+                    </select>
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <label for="power">
+                        Poder
+                    </label>
+
+                    <input
+                        type="number"
+                        id="power"
+                        placeholder="Ex: 15"
+                        min="1"
+                        required
+                    >
+
+                </div>
+
+
+
+                <div class="input-group">
+
+                    <label for="ability">
+                        Habilidade
+                    </label>
+
+                    <textarea
+                        id="ability"
+                        placeholder="Descreva a habilidade da carta..."
+                        required
+                    ></textarea>
+
+                </div>
+
+              
+                <button 
+                    type="submit"
+                    class="submit-button"
+                >
+                    Adicionar Carta
+                </button>
+
+            </form>
+
+        </section>
+
+
+
+        <section class="cards-section">
+
+            <div class="cards-container">
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer class="main-footer">
+
+        <p>
+            Projeto PWA - Gwent Deck Manager
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
